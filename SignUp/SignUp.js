@@ -127,4 +127,5 @@ validate.isRePassword = (selector) => {
     }
 }
 
+alert("Chỉnh sửa lần 1");
 
